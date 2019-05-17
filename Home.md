@@ -1,5 +1,5 @@
 # Welcome to the BioL++ wiki!
-![](https://github.com/rafo23/biolpp/blob/master/img/LogoBPP.png)
+<img src="https://github.com/rafo23/biolpp/blob/master/img/LogoBPP.png" width="350">
 
 A programming language for computational biology and bioinformatics.
 
